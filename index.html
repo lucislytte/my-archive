@@ -1,0 +1,48 @@
+atone <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Archive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>My Archive</h1>
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#log">Log</a>
+        </nav>
+        <button id="theme-toggle">Dark</button>
+    </header>
+
+    <main>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div id="filters"></div>
+            <div id="project-grid"></div>
+        </section>
+
+        <section id="log">
+            <h2>Dev Log</h2>
+            <form id="log-form">
+                <label for="log-title">Title</label>
+                <input id="log-title" type="text" required>
+                <label for="log-body">Entry</label>
+                <textarea id="log-body" required></textarea>
+                <button type="submit">Add Entry</button>
+            </form>
+            <ul id="log-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built by me</p>
+    </footer>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/log.js" defer></script>
+</body>
+</html>
